@@ -729,13 +729,12 @@ var CONFIG = {
         {type:"sets", name:"Tricep Pushdowns", sets:["8","8","8"], rest:"60 sec", cue:"Controlled, full range."},
         {type:"sets", name:"Ab In & Outs", sets:["10-12","10-12"], rest:"45 sec", cue:"Optional — skip it if you'd rather rest this week."}
       ]},
-      fri: {label:"Full Body + Athletic", note:"Strength focus continues. Box jumps stay low volume for the same reason as Phase 1 — explosiveness, not conditioning, not fatigue.", exercises:[
+      fri: {label:"Leg Day + Athletic", note:"A real leg day: five lower-body exercises and one upper-body press. You should feel this one in your legs. Box jumps stay low volume and come early while you're fresh — explosiveness, not conditioning.", exercises:[
         {type:"sets", name:"Leg Press", sets:["6","6","6"], rest:"2 min", cue:"Heavier than Phase 1 — full range, controlled. Drive it up with intent, lower under control."},
-        {type:"pullup", name:"Assisted Pull-Ups (Parallel Grip)", sets:3, rest:"2 min", cue:"Same idea as Phase 1 — beat last time on reps or assistance, not both at once. Drive it up with intent, lower under control."},
-        {type:"sets", name:"DB Incline Press", sets:["6","6","6"], rest:"2 min", cue:"Controlled tempo. Drive it up with intent, lower under control."},
-        {type:"sets", name:"Hamstring Curl", sets:["8","8","8"], rest:"75 sec", cue:"Slow and controlled, squeeze at the top."},
-        {type:"superset", name:"Curl + Skullcrusher Superset", rounds:3, rest:"60 sec after each round", cue:"Full range of motion, controlled."},
         {type:"sets", name:"Box Jumps (Low Volume)", sets:["3","3","3"], rest:"60-90 sec", cue:"Land soft, reset fully. Stop if landing quality drops."},
+        {type:"sets", name:"DB Incline Press", sets:["6","6","6"], rest:"2 min", cue:"Controlled tempo. Drive it up with intent, lower under control."},
+        {type:"sets", name:"Bulgarian Split Squat", sets:["6/leg","6/leg","6/leg"], rest:"2 min", cue:"Stable and controlled, full range. Add weight when all reps feel solid."},
+        {type:"sets", name:"Hamstring Curl", sets:["8","8","8"], rest:"75 sec", cue:"Slow and controlled, squeeze at the top."},
         {type:"sets", name:"Leg Extension", sets:["10-12","10-12"], rest:"60 sec", cue:"Controlled up and down, squeeze at the top. Done last on purpose so it doesn't tire your legs before the jumps."}
       ]}
     },
@@ -756,12 +755,11 @@ var CONFIG = {
         {type:"sets", name:"Tricep Pushdowns", sets:["8","8"], rest:"60 sec", cue:"Controlled, full range."},
         {type:"sets", name:"Ab In & Outs", sets:["10","10"], rest:"45 sec", cue:"Optional — skip it if you'd rather rest."}
       ]},
-      fri: {label:"Full Body Power", note:"Same conversion idea one more time to close the week. Everything trims down in volume as the season goes on — that's intentional, not a sign of losing ground. No Romanian deadlifts here, on purpose.", exercises:[
+      fri: {label:"Leg Power", note:"One more leg-focused day to close the week: five lower-body exercises and one upper-body press, with the explosive work first while you're fresh. No Romanian deadlifts here, on purpose.", exercises:[
         {type:"contrast", name:"Leg Press &rarr; Box Jump", rounds:3, liftReps:"4", jumpReps:"3", restBetween:"20-30 sec", restRounds:"90-120 sec", cue:"Moderate load leg press, then max-effort box jumps. Stop if jump quality drops."},
-        {type:"pullup", name:"Assisted Pull-Ups (Parallel Grip)", sets:3, rest:"75 sec", cue:"Lower volume like everything else this phase — quality reps, not max effort."},
         {type:"sets", name:"DB Incline Press", sets:["5","5","5"], rest:"90 sec", cue:"Controlled tempo."},
-        {type:"sets", name:"Bulgarian Split Squat", sets:["5/leg","5/leg"], rest:"75 sec", cue:"Controlled through the full range."},
-        {type:"superset", name:"Curl + Skullcrusher Superset", rounds:2, rest:"60 sec after each round", cue:"Full range of motion, controlled."},
+        {type:"sets", name:"Bulgarian Split Squat", sets:["5/leg","5/leg","5/leg"], rest:"75 sec", cue:"Controlled through the full range."},
+        {type:"sets", name:"Hamstring Curl", sets:["8","8"], rest:"75 sec", cue:"Slow and controlled, squeeze at the top."},
         {type:"sets", name:"Hip Abductor", sets:["10","10"], rest:"60 sec", cue:"Controlled, no momentum."},
         {type:"sets", name:"Leg Extension", sets:["10","10"], rest:"45 sec", cue:"Light and controlled, done last on purpose. Keep it easy this phase."}
       ]}
@@ -1986,7 +1984,7 @@ var CONFIG = {
     } catch(e){}
   }
 
-  function initDashboard(){
+  function initDashboard(){ 
     if (previewActive()) showPreviewBanner();
     renderHome();
     backfillExerciseCounts();
